@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #0b2033;
-  --color-mist: #f4f7f8;
-  --color-risk: #e35d45;
-  --color-amber: #c8732d;
-  --color-cyan-700: #17697a;
-  --color-cyan-800: #0c5a6b;
+  --color-ink: #172033;
+  --color-mist: #f4f6ff;
+  --color-risk: #ef5b4b;
+  --color-amber: #f4a340;
+  --color-cyan-700: #5966ff;
+  --color-cyan-800: #3447f2;
 }
 
 :root {
-  font-family: Inter, "Noto Sans SC", "Microsoft YaHei", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  color: #0b2033;
-  background: #f4f7f8;
+  font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f4f6ff;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -26,6 +26,10 @@ body {
   margin: 0;
   min-width: 320px;
   overflow-x: clip;
+  background:
+    radial-gradient(circle at 9% 2%, rgba(52, 148, 255, 0.12), transparent 27rem),
+    radial-gradient(circle at 88% 1%, rgba(111, 91, 255, 0.12), transparent 30rem),
+    #f4f6ff;
 }
 
 button,
@@ -35,7 +39,56 @@ summary {
 }
 
 ::selection {
-  background: rgba(23, 105, 122, 0.22);
+  background: rgba(89, 102, 255, 0.22);
+}
+
+.dashboard-card {
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 16px 42px rgba(58, 73, 148, 0.09);
+}
+
+.dashboard-panel {
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 14px 38px rgba(58, 73, 148, 0.07);
+  backdrop-filter: blur(14px);
+}
+
+.dashboard-section {
+  border-radius: 1rem;
+  background: #eef0ff;
+}
+
+.chart-grid {
+  stroke: #e7eaf5;
+}
+
+.chart-axis {
+  stroke: #cbd2e4;
+}
+
+#causes {
+  background: #3f4fe0 !important;
+  padding-bottom: 2.5rem;
+}
+
+#causes + section {
+  background: #596be8 !important;
+}
+
+[class*="bg-[#102b3b]"] {
+  background: #5969d8 !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+  box-shadow: 0 22px 55px rgba(52, 71, 195, 0.2) !important;
+}
+
+[class*="bg-[#0b2033]"] {
+  background: linear-gradient(135deg, #2335b8 0%, #3148d8 100%) !important;
+}
+
+[class*="border-l-4"] {
+  border-left-width: 0 !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
